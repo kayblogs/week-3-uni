@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link room</title>
+</head>
+    <style>
+
+        body {
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f9fafb;
+        color: #333;
+        }
+        table, td, th {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        table {
+            width: 200px;
+            margin-left:auto;
+            margin-right: auto;
+        }
+        th{
+            color: rgb(178, 52, 81);
+        }
+        .timetable {
+            width: 80%;
+            border-collapse: collapse;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .timetable th, .timetable td{
+            border: 1px solid #ccc;
+            height: 60px;
+            width: 12.5%;
+            vertical-align: middle;
+            padding: 8px;
+        }
+        .cosc001w {
+            background-color: rgb(102, 219, 106);
+            color: white;
+        }
+        .cosc001w.tutorial {
+            background-color: rgba(102, 219, 106, 0.5);
+            color: black;
+        }
+        .cosc011w {
+            background-color: rgb(119, 190, 248);
+            color: white;
+        }
+        .cosc011w.tutorial {
+            background-color: rgba(119, 190, 248, 0.5);
+            color: black;
+        }
+        .mmcs007w {
+            background-color: rgb(219, 167, 88);
+            color: white;
+        }
+        .mmcs007w.tutorial {
+            background-color: rgba(219, 167, 88, 0.5);
+            color: black;
+        }
+        .lunch {
+            background-color: rgba(254, 241, 101, 0.667);
+            color: white;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .free-day {
+            background-color: rgba(133, 171, 184, 0.8);
+            color: #555;
+            font-style: italic;
+        }
+
+        /* Week navigation styling */
+        .week-nav {
+        display: flex;
+        justify-content: center;
+        background-color: #1e293b;
+        padding: 10px;
+        gap: 10px;
+        }
+
+        .week-nav a {
+        text-decoration: none;
+        color: #f1f5f9;
+        background: #334155;
+        padding: 10px 16px;
+        border-radius: 8px;
+        transition: transform 0.2s;
+        }
+
+        .week-nav a:hover {
+        background: #475569;
+        transform: translateY(-2px);
+        }
+
+        .week-nav a.active {
+        background: #0ea5e9;
+        color: white;
+        font-weight: bold;
+        }
+
+        /* Section button bar styling */
+        .section-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        background-color: #e2e8f0;
+        padding: 12px;
+        border-bottom: 2px solid #cbd5e1;
+        }
+
+        .section-buttons a {
+        text-decoration: none;
+        color: #1e3a8a;
+        background: #bfdbfe;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-weight: 500;
+        transition:transform 0.2s;
+        }
+
+        .section-buttons a:hover {
+        background: #93c5fd;
+        transform: scale(1.05);
+        }
+
+        /* Section content styling */
+        section {
+        max-width: 800px;
+        margin: 40px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .profile-img {
+        width: 200px;
+        border: 3px solid #0ea5e9;
+        }
+
+        section h2 {
+        color: #0f172a;
+        margin-bottom: 10px;
+        }
+
+        a.internal-link {
+        color: #6b3fa9;
+        text-decoration: underline;
+        }
+
+        a.external-link {
+        color: #008000;
+        text-decoration: none;
+        border-bottom: 2px dashed #008000;
+        }
+        
+        a.external-link:hover {
+        color: #00b300;
+        border-bottom: 2px solid #00b300;
+        }
+    </style>
+    <body>
+      <nav>
+        <ul>
+            <li><a href="../week1/index.html">Week 1</a></li>
+            <li><a href="../week2/index.html">Week 2</a></li>
+            <li><a href="../week3/index.html" class="active">Week 3</a></li>
+            <li><a href="../week4/index.html">Week 4</a></li>
+            <li><a href="../week5/index.html">Week 5</a></li>
+        </ul>
+    </nav>
+    
+        <div class="section-buttons">
+            <a href="#introduction">Introduction</a>
+            <a href="#timetable">Timetable</a>
+            <a href="#reflection">Reflection</a>
+          </div>
+    
+    <section id="introduction">
+            <h2>Introduction</h2>
+            <p>Welcome to Week 3!</p>
+            <img src="/Users/christineeboka/Downloads/IMG_3317.jpeg" alt="Profile photo" class="profile-img">
+                <p>
+                  Welcome to my learning portfolio! I’m a student at 
+                  <a href="https://www.westminster.ac.uk/" target="_blank" class="external-link">University of Westminster</a>,
+                  studying Creative Computing.
+                </p>
+                <p>
+                    I am currently a member of 
+                    <a href="https://www.instagram.com/uwsudanceteam/" target="_blank" class="external-link">USWU Dance Team</a>
+                </p>
+                <p>
+                    I am looking forward to the
+                    <a href="https://www.westminster.ac.uk/current-students/events/2025-careers-and-enterprise-festival" 
+                    target="_blank" class="external-link">2025 Careers and Enterprise Festival</a>
+                </p>
+                <p>
+                  You can reach me at 
+                  <a href="mailto:2141045@westminster.ac.uk">Email</a>
+                </p>
+      </section>
+
+      <section id="timetable">
+            <h2>Timetable</h2>
+            <table class="timetable">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>9-11am</th>
+                      <td class="cosc001w lecture">COSC001W Lecture</td>
+                      <td class="free-day" rowspan="5">Free Day</td>
+                      <td class="cosc011w tutorial">COSC011W Tutorial</td>
+                      <td class="mmcs007w lecture">MMCS007W Lecture</td>
+                      <td class="cosc011w lecture">COSC011W Lecture</td>
+                  </tr>
+                  <tr>
+                      <th>11am-1pm</th>
+                      <td class="mmcs007w tutorial">MMCS007W Tutorial</td>
+                      <!-- Tuesday free continues -->
+                      <td class="cosc001w lecture">COSC001W Lecture</td>
+                      <td class="cosc001w tutorial">COSC001W Tutorial</td>
+                      <td class="mmcs007w lecture">MMCS007W Lecture</td>
+                  </tr>
+                  <tr>
+                      <th>1-2pm</th>
+                      <td class="lunch" colspan="5">Lunch Break</td>
+                      <!-- No Friday lunch cell; included in colspan -->
+                  </tr>
+                  <tr>
+                      <th>2-4pm</th>
+                      <td class="cosc011w tutorial">COSC011W Tutorial</td>
+                      <!-- Tuesday free continues -->
+                      <td class="free-day" rowspan="2">Free Afternoon</td>
+                      <td class="mmcs007w tutorial">MMCS007W Tutorial</td>
+                      <td class="cosc001w lecture">COSC001W Lecture</td>
+                  </tr>
+                  <tr>
+                      <th>4-6pm</th>
+                      <td class="free-day">Free Slot</td>
+                      <!-- Tuesday free continues -->
+                      <!-- Wednesday free continues -->
+                      <td class="cosc011w lecture">COSC011W Lecture</td>
+                      <td class="free-day">Free Slot</td>
+                  </tr>
+                </tbody>
+              </table>
+    </section>
+
+      <section id="reflection">
+            <h2>Reflection</h2>
+            <p>Summarize what you’ve learned in Week 3.</p>
+            <img src="/Users/christineeboka/Downloads/IMG_3317.jpeg" alt="Profile photo" class="profile-img">
+      </section>
+      <footer>
+        <p>Back to <a href="#top" class="internal-link">Top</a></p>
+        <p>&copy; 2025 My Portfolio</p>
+      </footer>
+</body>
+</html>
